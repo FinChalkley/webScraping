@@ -1,5 +1,13 @@
 [
   {
+    "date": "2026-11-27",
+    "home": "Swansea Storm U14 White",
+    "away": "Leadonites BC U14",
+    "homeScore": 132,
+    "awayScore": 21,
+    "opponent": "Swansea Storm U14 White"
+  },
+  {
     "date": "2026-10-25",
     "home": "Leadonites BC U14",
     "away": "Cardiff Met Archers U14",
@@ -14,13 +22,5 @@
     "homeScore": 38,
     "awayScore": 52,
     "opponent": "Cardiff Tribal Hunters U14"
-  },
-  {
-    "date": "2026-10-04",
-    "home": "Port Talbot Spartans U14",
-    "away": "Leadonites BC U14",
-    "homeScore": 84,
-    "awayScore": 42,
-    "opponent": "Port Talbot Spartans U14"
   }
 ]

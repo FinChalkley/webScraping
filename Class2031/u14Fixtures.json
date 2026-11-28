@@ -1,12 +1,5 @@
 [
   {
-    "date": "2026-11-27",
-    "time": "19:15",
-    "home": "Swansea Storm U14 White",
-    "away": "Leadonites BC U14",
-    "opponent": "Swansea Storm U14 White"
-  },
-  {
     "date": "2026-12-13",
     "time": "13:20",
     "home": "Leadonites BC U14",
@@ -19,5 +12,12 @@
     "home": "Newport Fire U14",
     "away": "Leadonites BC U14",
     "opponent": "Newport Fire U14"
+  },
+  {
+    "date": "2027-01-10",
+    "time": "12:00",
+    "home": "Cardiff Met Archers U14",
+    "away": "Leadonites BC U14",
+    "opponent": "Cardiff Met Archers U14"
   }
 ]

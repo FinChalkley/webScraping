@@ -13,13 +13,13 @@
   {
     "position": 2,
     "team": "Swansea Storm U14 White",
-    "played": 3,
-    "won": 3,
+    "played": 4,
+    "won": 4,
     "lost": 0,
-    "for": 315,
-    "against": 142,
-    "difference": 173,
-    "points": 6
+    "for": 447,
+    "against": 163,
+    "difference": 284,
+    "points": 8
   },
   {
     "position": 3,
@@ -57,12 +57,12 @@
   {
     "position": 6,
     "team": "Leadonites BC U14",
-    "played": 3,
+    "played": 4,
     "won": 1,
-    "lost": 2,
-    "for": 138,
-    "against": 155,
-    "difference": -17,
+    "lost": 3,
+    "for": 159,
+    "against": 287,
+    "difference": -128,
     "points": 2
   },
   {
