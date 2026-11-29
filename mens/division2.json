@@ -45,6 +45,17 @@
   },
   {
     "position": 5,
+    "team": "Chargers",
+    "played": 6,
+    "won": 2,
+    "lost": 4,
+    "for": 351,
+    "against": 450,
+    "difference": -99,
+    "points": "10-0"
+  },
+  {
+    "position": 6,
     "team": "Eagles",
     "played": 6,
     "won": 1,
@@ -55,25 +66,14 @@
     "points": "8-0"
   },
   {
-    "position": 6,
-    "team": "Chargers",
-    "played": 5,
-    "won": 1,
-    "lost": 4,
-    "for": 289,
-    "against": 391,
-    "difference": -102,
-    "points": "7-0"
-  },
-  {
     "position": 7,
     "team": "Tiger Sharks",
-    "played": 7,
+    "played": 8,
     "won": 0,
-    "lost": 7,
-    "for": 335,
-    "against": 454,
-    "difference": -119,
-    "points": "7-0"
+    "lost": 8,
+    "for": 394,
+    "against": 516,
+    "difference": -122,
+    "points": "8-0"
   }
 ]

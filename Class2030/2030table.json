@@ -1,21 +1,21 @@
 [
   {
     "position": 1,
+    "team": "Leadonites U15 Zonal",
+    "played": 4,
+    "won": 3,
+    "lost": 1,
+    "points": 10,
+    "win_percentage": 195.83
+  },
+  {
+    "position": 2,
     "team": "Worcester Wolves Academy U15 Zonal",
     "played": 3,
     "won": 3,
     "lost": 0,
     "points": 9,
     "win_percentage": 142.77
-  },
-  {
-    "position": 2,
-    "team": "Leadonites U15 Zonal",
-    "played": 3,
-    "won": 2,
-    "lost": 1,
-    "points": 7,
-    "win_percentage": 210.17
   },
   {
     "position": 3,
@@ -29,11 +29,11 @@
   {
     "position": 4,
     "team": "Bromsgrove School U15 Zonal",
-    "played": 1,
+    "played": 2,
     "won": 1,
-    "lost": 0,
-    "points": 3,
-    "win_percentage": 131.48
+    "lost": 1,
+    "points": 4,
+    "win_percentage": 89.63
   },
   {
     "position": 5,
