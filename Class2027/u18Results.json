@@ -1,5 +1,13 @@
 [
   {
+    "date": "2026-11-28",
+    "home": "Cardiff Met Archers U18 B",
+    "away": "Leadonites U18",
+    "homeScore": 0,
+    "awayScore": 20,
+    "opponent": "Cardiff Met Archers U18 B"
+  },
+  {
     "date": "2026-11-20",
     "home": "Swansea Storm U18M",
     "away": "Leadonites U18",
@@ -14,13 +22,5 @@
     "homeScore": 90,
     "awayScore": 63,
     "opponent": "Cardiff Met Archers U18"
-  },
-  {
-    "date": "2026-10-24",
-    "home": "Leadonites U18",
-    "away": "Cardiff City 18M",
-    "homeScore": 57,
-    "awayScore": 115,
-    "opponent": "Cardiff City 18M"
   }
 ]
