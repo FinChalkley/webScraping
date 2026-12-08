@@ -1,6 +1,17 @@
 [
   {
     "position": 1,
+    "team": "Cardiff Met Archers U18 B",
+    "played": 5,
+    "won": 4,
+    "lost": 1,
+    "for": 370,
+    "against": 229,
+    "difference": 141,
+    "points": 8
+  },
+  {
+    "position": 2,
     "team": "Cardiff City",
     "played": 3,
     "won": 3,
@@ -11,26 +22,15 @@
     "points": 6
   },
   {
-    "position": 2,
-    "team": "Cardiff Met Archers U18",
-    "played": 3,
-    "won": 3,
-    "lost": 0,
-    "for": 293,
-    "against": 190,
-    "difference": 103,
-    "points": 6
-  },
-  {
     "position": 3,
-    "team": "Cardiff Met Archers U18 B",
-    "played": 3,
-    "won": 2,
-    "lost": 1,
-    "for": 170,
-    "against": 123,
-    "difference": 47,
-    "points": 4
+    "team": "Cardiff Met Archers U18",
+    "played": 5,
+    "won": 3,
+    "lost": 2,
+    "for": 399,
+    "against": 390,
+    "difference": 9,
+    "points": 6
   },
   {
     "position": 4,
