@@ -56,24 +56,24 @@
   },
   {
     "position": 6,
-    "team": "Eagles",
-    "played": 7,
+    "team": "Tiger Sharks",
+    "played": 9,
     "won": 1,
-    "lost": 6,
-    "for": 315,
-    "against": 403,
-    "difference": -88,
-    "points": "9-0"
+    "lost": 8,
+    "for": 470,
+    "against": 567,
+    "difference": -97,
+    "points": "11-0"
   },
   {
     "position": 7,
-    "team": "Tiger Sharks",
+    "team": "Eagles",
     "played": 8,
-    "won": 0,
-    "lost": 8,
-    "for": 394,
-    "against": 516,
-    "difference": -122,
-    "points": "8-0"
+    "won": 1,
+    "lost": 7,
+    "for": 366,
+    "against": 479,
+    "difference": -113,
+    "points": "10-0"
   }
 ]

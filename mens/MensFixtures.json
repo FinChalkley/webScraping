@@ -1,12 +1,5 @@
 [
   {
-    "date": "2026-12-10",
-    "time": "19:50",
-    "home": "Leadonites",
-    "away": "Chargers",
-    "opponent": "Chargers"
-  },
-  {
     "date": "2027-01-14",
     "time": "19:50",
     "home": "Leadonites",
@@ -19,5 +12,12 @@
     "home": "White Sharks",
     "away": "Leadonites",
     "opponent": "White Sharks"
+  },
+  {
+    "date": "2027-04-01",
+    "time": "19:50",
+    "home": "Leadonites",
+    "away": "Eagles",
+    "opponent": "Eagles"
   }
 ]
