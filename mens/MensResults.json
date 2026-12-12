@@ -1,5 +1,13 @@
 [
   {
+    "date": "2026-12-10",
+    "home": "Leadonites",
+    "away": "Chargers",
+    "homeScore": 78,
+    "awayScore": 54,
+    "opponent": "Chargers"
+  },
+  {
     "date": "2026-12-03",
     "home": "Leadonites",
     "away": "Vipers",
@@ -14,13 +22,5 @@
     "homeScore": 82,
     "awayScore": 87,
     "opponent": "White Sharks"
-  },
-  {
-    "date": "2026-11-19",
-    "home": "Leadonites",
-    "away": "Cyclones",
-    "homeScore": 61,
-    "awayScore": 55,
-    "opponent": "Cyclones"
   }
 ]

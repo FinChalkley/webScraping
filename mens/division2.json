@@ -1,36 +1,36 @@
 [
   {
     "position": 1,
-    "team": "Vipers",
-    "played": 8,
+    "team": "Leadonites",
+    "played": 10,
     "won": 7,
-    "lost": 1,
-    "for": 562,
-    "against": 390,
-    "difference": 172,
-    "points": "22-0"
+    "lost": 3,
+    "for": 634,
+    "against": 615,
+    "difference": 19,
+    "points": "24-0"
   },
   {
     "position": 2,
-    "team": "Leadonites",
+    "team": "Cyclones",
     "played": 9,
-    "won": 6,
-    "lost": 3,
-    "for": 556,
-    "against": 561,
-    "difference": -5,
-    "points": "21-0"
+    "won": 7,
+    "lost": 2,
+    "for": 684,
+    "against": 532,
+    "difference": 152,
+    "points": "23-0"
   },
   {
     "position": 3,
-    "team": "Cyclones",
-    "played": 8,
-    "won": 6,
+    "team": "Vipers",
+    "played": 9,
+    "won": 7,
     "lost": 2,
-    "for": 605,
-    "against": 479,
-    "difference": 126,
-    "points": "20-0"
+    "for": 615,
+    "against": 469,
+    "difference": 146,
+    "points": "23-0"
   },
   {
     "position": 4,
@@ -46,13 +46,13 @@
   {
     "position": 5,
     "team": "Chargers",
-    "played": 7,
+    "played": 8,
     "won": 3,
-    "lost": 4,
-    "for": 416,
-    "against": 479,
-    "difference": -63,
-    "points": "13-0"
+    "lost": 5,
+    "for": 470,
+    "against": 557,
+    "difference": -87,
+    "points": "14-0"
   },
   {
     "position": 6,
