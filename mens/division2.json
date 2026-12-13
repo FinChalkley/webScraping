@@ -46,13 +46,13 @@
   {
     "position": 5,
     "team": "Chargers",
-    "played": 8,
-    "won": 3,
+    "played": 7,
+    "won": 2,
     "lost": 5,
-    "for": 470,
-    "against": 557,
-    "difference": -87,
-    "points": "14-0"
+    "for": 416,
+    "against": 506,
+    "difference": -90,
+    "points": "11-0"
   },
   {
     "position": 6,
@@ -68,12 +68,12 @@
   {
     "position": 7,
     "team": "Eagles",
-    "played": 8,
+    "played": 7,
     "won": 1,
-    "lost": 7,
-    "for": 366,
-    "against": 479,
-    "difference": -113,
-    "points": "10-0"
+    "lost": 6,
+    "for": 315,
+    "against": 425,
+    "difference": -110,
+    "points": "9-0"
   }
 ]
