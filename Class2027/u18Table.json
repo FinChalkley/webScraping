@@ -34,6 +34,17 @@
   },
   {
     "position": 4,
+    "team": "Cougars U18",
+    "played": 4,
+    "won": 2,
+    "lost": 2,
+    "for": 326,
+    "against": 359,
+    "difference": -33,
+    "points": 4
+  },
+  {
+    "position": 5,
     "team": "Vale Vipers",
     "played": 5,
     "won": 2,
@@ -44,7 +55,7 @@
     "points": 4
   },
   {
-    "position": 5,
+    "position": 6,
     "team": "Swansea Storm",
     "played": 2,
     "won": 1,
@@ -52,17 +63,6 @@
     "for": 100,
     "against": 86,
     "difference": 14,
-    "points": 2
-  },
-  {
-    "position": 6,
-    "team": "Cougars U18",
-    "played": 3,
-    "won": 1,
-    "lost": 2,
-    "for": 230,
-    "against": 289,
-    "difference": -59,
     "points": 2
   },
   {
@@ -79,12 +79,12 @@
   {
     "position": 8,
     "team": "Pontypridd Panthers U18",
-    "played": 2,
+    "played": 3,
     "won": 0,
-    "lost": 2,
-    "for": 118,
-    "against": 166,
-    "difference": -48,
+    "lost": 3,
+    "for": 188,
+    "against": 262,
+    "difference": -74,
     "points": 0
   }
 ]
